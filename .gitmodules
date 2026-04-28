@@ -1,0 +1,30 @@
+[submodule "OpenHands"]
+	path = OpenHands
+	url = https://github.com/All-Hands-AI/OpenHands.git
+[submodule "agno"]
+	path = agno
+	url = https://github.com/agno-agi/agno.git
+[submodule "ARC-AGI"]
+	path = ARC-AGI
+	url = https://github.com/fchollet/ARC-AGI.git
+[submodule "openclaw"]
+	path = openclaw
+	url = https://github.com/openclaw/openclaw.git
+[submodule "future-agi"]
+	path = future-agi
+	url = https://github.com/future-agi/future-agi.git
+[submodule "traceAI"]
+	path = traceAI
+	url = https://github.com/future-agi/traceAI.git
+[submodule "ai-evaluation"]
+	path = ai-evaluation
+	url = https://github.com/future-agi/ai-evaluation.git
+[submodule "agent-opt"]
+	path = agent-opt
+	url = https://github.com/future-agi/agent-opt.git
+[submodule "simulate-sdk"]
+	path = simulate-sdk
+	url = https://github.com/future-agi/simulate-sdk.git
+[submodule "agent-command-center-sdk"]
+	path = agent-command-center-sdk
+	url = https://github.com/future-agi/agent-command-center-sdk.git
